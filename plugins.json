@@ -1,0 +1,23 @@
+[
+    {
+        "iconUrl": "https://allmanga.to/favicon.ico",
+        "fileHash": "sha256-3a6abf99871a8ea2404806e5cd7dfcc705ffbf57f17cd63f6893db0ced0df9dc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/v0idspace/ac-cs3-plugins",
+        "fileSize": 59333,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "AnimeChicken"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 1,
+        "internalName": "AnimeChicken",
+        "description": "Anime and Anime Movie streaming via AnimeChicken / AllAnime API",
+        "url": "https://raw.githubusercontent.com/v0idspace/ac-cs3-plugins/builds/AnimeChicken.cs3",
+        "name": "AnimeChicken"
+    }
+]
