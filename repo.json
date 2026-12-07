@@ -1,0 +1,9 @@
+{
+  "name": "AnimeChicken Repo",
+  "description": "Anime and Anime Movie Cloudstream 3 extension",
+  "iconUrl": "https://allmanga.to/favicon.ico",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/v0idspace/ac-cs3-plugins/builds/plugins.json"
+  ]
+}
